@@ -31,20 +31,21 @@ We perform a two-phase causal audit across **six open-weight language models (7B
 
 ## Quick Verification: Rebuild Ledger & All 5 Figures (< 10s, CPU)
 
-bash
+```bash
 pip install -r requirements.txt
 python scripts/build_master_ledger_and_figures.py
-
+```
 
 This regenerates `paper_artifacts/master_ledger.json`, `paper_artifacts/master_ledger.md`, and all five publication figures (`fig1`–`fig5` in PNG and vector PDF) directly from `captures/*.json` with zero manual transcription.
 
 ## Citation
 
-bibtex
+```bibtex
 @misc{anderer2026prefill,
   title  = {Prefill Register Laundering and the Attention-Firewall Ceiling in Dense and Hybrid Transformers},
   author = {Hunter Anderer},
   year   = {2026},
   month  = {December},
-  url    = {https://github.com/TealGrapes93/prefill-register-laundering}
+  url    = {https://github.com/SupranonTech/prefill-register-laundering}
 }
+```
