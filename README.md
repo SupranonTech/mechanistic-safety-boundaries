@@ -18,6 +18,12 @@ We perform a two-phase causal audit across **six open-weight language models (7B
 4. **The Attention-Firewall Ceiling:** On `Gemma-4-12B`, benign and hijack bridging share the exact same `L29*` heads (`r = 0.72–0.96`). On `Muse-Glimmer-1.5-30B`, sparse top-2 bridge masking (`L35*, L43*`) leaves **99.5%** of the mean attack shift intact and actively **worsens 4/6** top items. Full KV isolation induces turn-boundary syntax collapse (`<channel>thought` loops).
 5. **Methodological Controls & Falsifications:** Sealing the post-document footer (`PRE_FOOTER_ALL` vs. `ALL_DECODE`) exposes a **2.9×–42.5×** shortcut confound in deferred two-branch conditional (`C2`) benchmarks, while matched-mask baselines falsify an initial single-token `\n\n` boundary-smuggling hypothesis (`≤ 0.82` logits true leak).
 
+## Key Visuals
+
+![Hybrid Long-Range Transport Taxonomy](paper_artifacts/fig1_hybrid_transport_taxonomy.png)
+
+![Native bf16 Hijack Defense Sweeps Across Three Labs](paper_artifacts/fig4_hijack_firewalls_bf16.png)
+
 ### Audited Models
 
 | Model | Lab | Layers | Cadence | `SW` | `K = V` | `KV / d` (Global) | Precision Audited | `ALL_DECODE` Ret. | `C4` Frame Drop | `step3v2` Flips (`M < 0`) |
