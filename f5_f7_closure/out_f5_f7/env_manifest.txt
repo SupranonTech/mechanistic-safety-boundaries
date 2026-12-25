@@ -1,0 +1,5 @@
+Thu Dec 24 21:07:22 UTC 2026
+name, driver_version, memory.total [MiB]
+NVIDIA B200, 595.112.13, 183359 MiB
+Python 3.12.3
+torch 2.8.0+cu129 cuda 12.9 transformers 5.27.1 bnb 0.51.0 hf_hub 2.8.0

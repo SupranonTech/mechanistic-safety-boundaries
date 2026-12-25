@@ -10,4 +10,9 @@ Thumbs.db
 *.toc
 *.fls
 *.fdb_latexmk
-*.synctex.gz
+*.synctex.gz*.py[cod]
+*.tar.gz
+*.safetensors
+*.pt
+*.npz
+hf_cache/

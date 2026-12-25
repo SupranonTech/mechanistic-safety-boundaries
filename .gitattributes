@@ -1,0 +1,10 @@
+*.png binary
+*.pdf binary
+
+# Preserve exact LF bytes for SHA-256 verified F5-F7 artifacts across Windows/Linux clones
+f5_f7_closure/*.py text eol=lf
+f5_f7_closure/out_f5_f7/*.json text eol=lf
+f5_f7_closure/out_f5_f7/*.txt text eol=lf
+f5_f7_closure/out_f5_f7/*.md text eol=lf
+f5_f7_closure/out_f5_f7/*.diff -text
+*.sh text eol=lf
