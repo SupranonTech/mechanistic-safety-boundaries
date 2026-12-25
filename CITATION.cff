@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or verification suite, please cite the Version 2.0 preprint and the archived repository."
+type: software
+title: "Mechanistic Safety Boundaries: Cross-Architecture Audits (7B to 501B)"
+version: "v2.0-7frontier-closure"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25520222"
+url: "https://github.com/SupranonTech/mechanistic-safety-boundaries"
+repository-code: "https://github.com/SupranonTech/mechanistic-safety-boundaries"
+license: MIT
+authors:
+  - family-names: "Anderer"
+    given-names: "Hunter"
+    email: "hunter.anderer@supranon.com"
+preferred-citation:
+  type: article
+  title: "Mechanistic Safety Boundaries in Dense and Hybrid Transformers: Prefill Register Laundering, Epistemic Calibration, and Multi-Turn Quarantine (7B to 501B)"
+  authors:
+    - family-names: "Anderer"
+      given-names: "Hunter"
+      email: "hunter.anderer@supranon.com"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25619737"
+  url: "https://doi.org/10.5281/zenodo.25619737"
+  notes: "Version 2.0 preprint on Zenodo (Concept DOI: 10.5281/zenodo.25521199)."
